@@ -3,7 +3,7 @@
 %define gitbranchd %(echo %{gitbranch} |sed -e "s,/,-,g")
 Summary:	The new screenshot capture utility, replaces KSnapshot
 Name:		spectacle
-Version:	6.8.3
+Version:	6.8.4
 Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		System/Base
